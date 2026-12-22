@@ -1,0 +1,1 @@
+import{n as e}from"./request-CSvjufUg.js";var t={id:`lift-hall`,label:`엘리베이터 홀`,title:`지금 층의 승강기 앞에 서서 걸어요`,order:49,feature:`viewpoints`,run({core:t}){e(t,{kind:`scene`,id:`lift-hall`})}};export{t as default};

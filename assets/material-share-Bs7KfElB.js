@@ -1,0 +1,1 @@
+function e(e){let t=e.uniforms;if(!t)return e.clone();e.uniforms={};let n;try{n=e.clone()}finally{e.uniforms=t}return n.uniforms=t,n}export{e as t};

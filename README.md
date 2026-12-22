@@ -1,8 +1,25 @@
 # Kapehorn Tower Live
 
-케이프혼 타워 지하주차장을 시간 흐름으로 돌려 보는 시뮬레이션의 빌드 결과만 담은 저장소입니다. 소스는 여기 없습니다.
+케이프혼 타워 ALT2의 주차 운영을 시뮬레이션하는 웹 뷰어입니다. 이 저장소는 정적 배포 파일만 담습니다.
 
-- 사이트: https://bluemetalkevin.github.io/ktower-live/
-- WebMCP: Chrome 146 이상에서 chrome://flags 의 "WebMCP for testing"을 켜고 위 주소를 탭으로 열면 도구 32개가 등록됩니다. 콘솔에서 `__ktl.webmcp`로 확인합니다.
-- 자료 출처: 페이지 안 "자료" 안내에 있습니다. 차 모델 일부는 Sketchfab의 CC BY 4.0 모델(작성자 표기 포함)이고, 질감은 Poly Haven(CC0)입니다.
-- LICENSE(MIT)는 이 저장소의 코드에만 해당하고, 차 모델과 질감은 위 각자의 라이선스를 따릅니다.
+- [기본 뷰어](https://bluemetalkevin.github.io/ktower-live/)에서 LIVE를 켜면 하루 운영으로 시작합니다.
+- [하루 운영 바로가기](https://bluemetalkevin.github.io/ktower-live/?live=day&r1in=2.5&r1out=4&r2in=2.5&r2out=4)에서 평일 또는 휴일과 방문 수요를 선택합니다. 08시부터 22시까지 입출차를 접수합니다.
+- [이전 버전 v0.3.16](https://bluemetalkevin.github.io/ktower-live/versions/v0.3.16/)은 별도로 보관합니다.
+
+## v0.3.52
+
+하루를 새로 시작할 때마다 시드가 바뀝니다. 상세 통계에서 시드를 확인할 수 있습니다. 같은 일정을 다시 보려면 같은 운영 조건과 버전에서 주소에 `&seed=45`처럼 시드를 지정합니다. 관제 및 혼잡도 테스트도 LIVE 패널의 탭에서 선택할 수 있습니다.
+
+수요와 체류 시간, 차량 제원 및 설비 동작에는 가정값이 포함됩니다. 결과는 설계 검토용입니다.
+
+## 자료와 라이선스
+
+Sketchfab 차량 모델은 경량화하고 치수와 방향을 조정했습니다. 차량별 출처는 LIVE 설비 정보의 차량 모델 출처와 각 모델에 포함되어 있습니다. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)을 따릅니다.
+
+- 2022 Ferrari 296 GTB by matlop00739
+- 2021 Lamborghini Huracán STO by DisneyCars
+- 2017 McLaren 720S by Ddiaz Design
+- [2023 Land Rover Range Rover Evoque](https://sketchfab.com/3d-models/2023-land-rover-range-rover-evoque-f9997207d55d4f5eb9d02240986bd07f) by twr422
+- [Chevrolet Damas](https://sketchfab.com/3d-models/chevrolet-damas-70f8556e4b3840e7b975f0e000b54757) by own.guest
+
+기존 버전의 Poly Haven 질감은 CC0입니다. 건물과 차량, 지도, 글꼴, 질감 등 개별 자료에는 해당 출처의 이용 조건이 적용됩니다. 코드의 [라이선스](LICENSE)와 [외부 라이브러리 및 글꼴 안내](licenses/)를 참고하세요.

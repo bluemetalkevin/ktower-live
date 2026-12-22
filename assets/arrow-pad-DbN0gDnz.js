@@ -1,0 +1,1 @@
+var e={id:`arrow-pad`,label:`화살표 판`,title:`걷기 화살표 판(▲▼◀▶)을 보이거나 숨김. 키보드 없이 누르는 동안 걷고 돎`,order:50,feature:`walk-tools`,run({features:e}){return e.isEnabled(`arrow-pad`)?e.disable(`arrow-pad`):e.enable(`arrow-pad`)}};export{e as default};

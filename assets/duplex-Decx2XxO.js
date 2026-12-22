@@ -1,0 +1,1 @@
+var e={id:`duplex`,label:`복층 함께`,title:`6F와 PH1을 한 층처럼 함께 봐요(다시 누르면 꺼요)`,order:44,feature:`duplex-offer`,run({core:e}){let t=e.state.duplex;if(!t)throw Error(`복층 기능(duplex)이 켜지지 않았음`);e.store.set({duplex:{...t,on:!t.on}}),e.markDirty()}};export{e as default};

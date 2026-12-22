@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/drawer-BW-xXOzN.js","assets/model-6XlNm0Gi.js","assets/rules-Dmp2qRBt.js","assets/select-Cx4wt1qn.js","assets/built-piece-BNepP8g8.js"])))=>i.map(i=>d[i]);
+import{li as e}from"./index-DUzPiH0Q.js";var t={id:`interior-finishes-switch`,order:23,enabled:!0,async setup(t){if(typeof document>`u`)return;let{attachFinishesDrawer:n}=await e(async()=>{let{attachFinishesDrawer:e}=await import(`./drawer-BW-xXOzN.js`);return{attachFinishesDrawer:e}},__vite__mapDeps([0,1,2,3,4]));return n(t.core)}};export{t as default};

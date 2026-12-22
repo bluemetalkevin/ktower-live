@@ -1,0 +1,1 @@
+import{G as e,K as t,ot as n}from"./index-DUzPiH0Q.js";var r={id:`sun`,order:50,setup(r){let{core:i}=r,a=i.state.sun?.selection??{...n.default},o=e(r,a);t.current=o;let s=i.store.subscribe(e=>{let t=e.sun?.selection;t&&t!==a&&(a=t,o.setSelection(t))});return()=>{s(),o.dispose(),t.current===o&&(t.current=null)}}};export{r as default};

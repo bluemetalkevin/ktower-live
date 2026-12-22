@@ -1,0 +1,1 @@
+var e={id:`furniture-editor`,order:31,enabled:!0,onKey:`editor`,setup(){return()=>{}}};export{e as default};

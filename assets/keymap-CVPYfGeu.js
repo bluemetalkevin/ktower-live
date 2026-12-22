@@ -1,0 +1,1 @@
+var e={id:`keymap`,label:`단축키`,title:`단축키 목록(? 키로도 열고 닫음)`,order:51,feature:`walk-tools`,run({core:e}){e.keymap?.setOpen(e.state.keymap?.open!==!0)}};export{e as default};

@@ -1,0 +1,1 @@
+import{n as e}from"./request-CSvjufUg.js";var t={id:`viewpoint-front`,label:`정면`,title:`시점: 건물 정면(남쪽)에서 전체를 봐요`,order:40,feature:`viewpoints`,run({core:t}){e(t,{kind:`viewpoint`,id:`front`})}};export{t as default};

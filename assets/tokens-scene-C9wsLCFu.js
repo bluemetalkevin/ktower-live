@@ -1,0 +1,1 @@
+var e={"scale-figure":{"ghost-ok":{hex:`#1d5fd1`,rgb:[.114,.373,.82]},"ghost-bad":{hex:`#ff5a4f`,rgb:[1,.353,.31]}},"plan-drawing":{paper:{hex:`#ffffff`,rgb:[1,1,1]},line:{hex:`#15181c`,rgb:[.082,.094,.11]}}};export{e as t};

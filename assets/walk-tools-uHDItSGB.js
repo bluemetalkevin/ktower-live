@@ -1,0 +1,1 @@
+var e={id:`walk-tools`,order:40,setup(){}};export{e as default};

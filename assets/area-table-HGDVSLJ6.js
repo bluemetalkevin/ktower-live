@@ -1,0 +1,1 @@
+var e={id:`area-table`,label:`면적 표`,title:`층별 실 넓이(㎡와 평)와 대지 면적, 주차 대수 표를 열고 닫아요`,order:31,feature:`labels`,statusId:null,run({core:e}){let t=e.state.labels;t&&e.store.set({labels:{...t,table:!t.table}})}};export{e as default};

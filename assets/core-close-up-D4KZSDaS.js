@@ -1,0 +1,1 @@
+import{n as e}from"./request-CSvjufUg.js";var t={id:`core-close-up`,label:`코어 확대`,title:`지금 층의 코어(계단, 승강기, 홀)를 위에서 가까이 봐요`,order:48,feature:`viewpoints`,run({core:t}){e(t,{kind:`scene`,id:`core`})}};export{t as default};

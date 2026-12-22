@@ -1,0 +1,1 @@
+import{n as e}from"./request-CSvjufUg.js";var t={id:`viewpoint-top`,label:`위`,title:`시점: 바로 위에서 내려다봐요`,order:42,feature:`viewpoints`,run({core:t}){e(t,{kind:`viewpoint`,id:`top`})}};export{t as default};

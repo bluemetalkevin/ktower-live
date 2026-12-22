@@ -1,0 +1,1 @@
+var e={unresolved:{hex:`#ec7212`,rgb:[.925,.447,.071]},provisional:{hex:`#9c1f6e`,rgb:[.612,.122,.431]},floorAbove:{hex:`#0e7c86`,rgb:[.055,.486,.525]},floorBelow:{hex:`#6d4bd8`,rgb:[.427,.294,.847]}};export{e as t};

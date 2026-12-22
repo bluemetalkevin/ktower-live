@@ -1,0 +1,1 @@
+import"./cars-raiwbHUg.js";function e(e){let t=e>>>0;return()=>{t=t+1831565813>>>0;let e=t;return e=Math.imul(e^e>>>15,e|1),e^=e+Math.imul(e^e>>>7,e|61),((e^e>>>14)>>>0)/4294967296}}var t=e=>Math.max(0,Math.floor((e-1)/10));export{e as n,t};

@@ -1,0 +1,1 @@
+import{n as e}from"./request-CSvjufUg.js";var t={id:`indoor-corner-nw`,label:`실내 ↖ 모서리`,title:`지금 층의 도면 왼쪽 위(↖) 모서리 안쪽 눈높이에서 층 전체를 봐요`,order:44,feature:`viewpoints`,run({core:t}){e(t,{kind:`indoor-corner`,id:`nw`})}};export{t as default};

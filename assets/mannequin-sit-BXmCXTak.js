@@ -1,0 +1,1 @@
+var e=`/ktower-live/assets/mannequin-sit-CPWoGW81.glb`;export{e as default};

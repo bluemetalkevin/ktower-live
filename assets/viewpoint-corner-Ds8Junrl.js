@@ -1,0 +1,1 @@
+import{n as e}from"./request-CSvjufUg.js";var t={id:`viewpoint-corner`,label:`코너`,title:`시점: 남동쪽 모서리에서 전체를 봐요`,order:41,feature:`viewpoints`,run({core:t}){e(t,{kind:`viewpoint`,id:`corner`})}};export{t as default};

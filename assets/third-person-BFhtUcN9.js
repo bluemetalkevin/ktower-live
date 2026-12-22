@@ -1,0 +1,1 @@
+var e={id:`third-person`,label:`3인칭`,title:`걷기에서 1인칭과 3인칭(175cm 마네킹)을 바꿔요(V 키)`,order:30,feature:`third-person`,statusId:null,run({core:e}){e.thirdPerson?.toggle()}};export{e as default};

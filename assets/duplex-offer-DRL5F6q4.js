@@ -1,0 +1,1 @@
+var e={id:`duplex-offer`,order:31,setup(){}};export{e as default};

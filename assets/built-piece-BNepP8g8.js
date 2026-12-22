@@ -1,0 +1,1 @@
+var e=e=>typeof e==`string`?e.split(`@`)[0]:e,t=/^[A-Za-z가-힣][A-Za-z0-9가-힣_-]{0,39}$/;export{e as n,t};

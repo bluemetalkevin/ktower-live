@@ -1,0 +1,1 @@
+#measure-panel{top:calc(var(--kt-options-bottom,12px) + var(--kt-tools-gap,8px) + var(--kt-tools-h,42px) + 6px);max-width:calc(100% - 32px);position:absolute;left:50%;transform:translate(-50%)}

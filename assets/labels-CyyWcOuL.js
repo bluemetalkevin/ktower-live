@@ -1,0 +1,1 @@
+var e={id:`labels`,label:`라벨`,title:`실 이름과 넓이 라벨을 보이거나 숨겨요(라벨을 누르면 그 실을 강조해요)`,order:30,feature:`labels`,statusId:null,run({core:e}){let t=e.state.labels;t&&e.store.set({labels:{...t,visible:!t.visible}})}};export{e as default};
